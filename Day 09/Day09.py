@@ -2,7 +2,7 @@ import re
 
 print("starting")
 
-f = open("Day 7/Data.txt")
+f = open("Day 09/Data.txt")
 
 for line in f:
     print(line)
